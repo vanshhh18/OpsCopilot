@@ -37,11 +37,11 @@ db = SessionLocal()
 
 vendor = Vendor(
 
-    name="Vansh Mittal",
+    name="Demo Vendor",
 
-    email="vendor@hobbyfi.com",
+    email="demo.vendor@example.com",
 
-    phone="9876543210",
+    phone="9000000000",
 
     academy_name="HobbyFi Sports Arena",
 
